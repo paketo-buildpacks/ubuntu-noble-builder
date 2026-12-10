@@ -4,7 +4,7 @@ description = 'Ubuntu 24.04 Noble Numbat base image with no buildpacks included.
 version = '0.21.32'
 
 [build]
-image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.168'
+image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.169'
 
 [run]
 [[run.images]]
