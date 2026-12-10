@@ -41,7 +41,7 @@ uri = 'docker://docker.io/paketobuildpacks/web-servers:4.19.0'
 version = '4.19.0'
 
 [lifecycle]
-version = '0.21.31'
+version = '0.21.32'
 
 [[order]]
 [[order.group]]
