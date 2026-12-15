@@ -17,8 +17,8 @@ uri = 'docker://docker.io/paketobuildpacks/java:23.0.0'
 version = '23.0.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/nodejs:10.19.0'
-version = '10.19.0'
+uri = 'docker://docker.io/paketobuildpacks/nodejs:11.0.0'
+version = '11.0.0'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/php:3.9.0'
@@ -86,7 +86,7 @@ version = '23.0.0'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/nodejs'
-version = '10.19.0'
+version = '11.0.0'
 
 [[order]]
 [[order.group]]
@@ -94,7 +94,7 @@ id = 'paketo-buildpacks/procfile'
 version = '5.15.10'
 
 [build]
-image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.173'
+image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.174'
 
 [run]
 [[run.images]]
